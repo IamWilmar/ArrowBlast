@@ -1,0 +1,21 @@
+# Build output
+bin/
+build/
+
+# Garmin developer keys - NEVER commit these
+*.der
+*.pem
+*.key
+developer_key
+developer_key.*
+
+# IDE
+.vscode/
+.settings/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
